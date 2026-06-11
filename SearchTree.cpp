@@ -15,4 +15,7 @@ class Node{
         }
 };
 
-class BinaryTree{};
+class BinaryTree{
+    public:
+        Node* root;
+};
