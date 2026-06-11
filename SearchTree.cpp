@@ -47,6 +47,19 @@ class BinaryTree{
         }
 
         void search(string element, Node*& parent, Node *&current){
-            
+            current = root;
+            parent = NULL;
+
+            while(current != NULL && current->info != element){
+                parent = current;
+                if (element < current->info){
+                    current = current->leftchild;
+                }
+                else{
+                    current = current->rightchild;
+                }
+            }
         }
+
+        
 };
