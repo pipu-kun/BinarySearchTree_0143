@@ -8,6 +8,9 @@ class Node{
         Node* leftchild;
         Node* rightchild;
 
-        Node(){}
+        Node(string i, Node* left, Node* right){
+            info = i;
+            leftchild = left;
+            rightchild = right;
         }
 };
