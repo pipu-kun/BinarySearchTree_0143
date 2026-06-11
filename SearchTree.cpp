@@ -33,5 +33,16 @@ class BinaryTree{
             Node* current = NULL;
 
             search(element, parent, current);
+
+            if (parent == NULL){
+                root = newnode;
+                return;
+            }
+            if (element < parent->info){
+                parent->leftchild = newnode;
+            }
+            else if (element > parent->info){
+                parent->rightchild = newnode;
+            }
         }
 };
