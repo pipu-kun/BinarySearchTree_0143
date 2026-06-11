@@ -61,5 +61,15 @@ class BinaryTree{
             }
         }
 
-        void inorder(Node *ptr){}
+        void inorder(Node *ptr){
+            if (root == NULL){
+                cout << "tree is empty\n";
+                return;
+            }
+            if (ptr != NULL){
+                inorder(ptr->leftchild);
+                cout << ptr->info << " ";
+                inorder(ptr->rightchild);
+            }
+        }
 };
