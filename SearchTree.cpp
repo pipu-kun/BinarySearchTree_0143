@@ -74,6 +74,14 @@ class BinaryTree{
         }
 
         void preorder(Node *ptr){
-                  
+            if (root == NULL){
+                cout << "tree is empty\n";
+                return;
+            }
+            if(ptr != NULL){
+                cout << ptr->info << " ";
+                preorder(ptr->leftchild);
+                preorder(ptr->rightchild);
+            }  
         }
 };
