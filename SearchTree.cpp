@@ -7,4 +7,7 @@ class Node{
         string info;
         Node* leftchild;
         Node* rightchild;
+
+        Node(){}
+        }
 };
