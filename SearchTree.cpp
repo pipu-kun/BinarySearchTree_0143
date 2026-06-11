@@ -23,5 +23,13 @@ class BinaryTree{
             root = NULL;
         }
 
-        void insert(){}
+        void insert(string element){
+            Node* newnode = new Node(element, NULL, NULL);
+            newnode->info = element;
+            newnode->leftchild = NULL;
+            newnode->rightchild = NULL;
+
+            Node* parent = NULL;
+            Node* current = NULL;
+        }
 };
