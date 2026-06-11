@@ -84,4 +84,55 @@ class BinaryTree{
                 preorder(ptr->rightchild);
             }  
         }
+
+        void postorder(Node *ptr){
+            if (root == NULL){
+                cout << "tree is empty\n";
+                return;
+            }
+            if(ptr != NULL){
+                postorder(ptr->leftchild);
+                postorder(ptr->rightchild);
+                cout << ptr->info << " ";
+            }  
+        }
 };
+
+int main(){
+    BinaryTree t;
+
+    while(true){
+        cout << " - - - MENU - - -\n";
+        cout << "1. Insert\n";
+        cout << "2. Inorder\n";
+        cout << "3. Preorder\n";
+        cout << "4. Postorder\n";
+        cout << "5. Exit\n";
+        cout << "Enter your choice: ";
+        char ch;
+        cin >> ch;
+        switch(ch){
+            case '1':{
+                cout << "Enter a word: ";
+                string word;
+                cin >> word;
+                t.insert(word);
+                break;
+            }
+            case '2':{
+                t.inorder(t.root);
+                break;
+            }
+            case '3':{
+                t.preorder(t.root);
+                break;
+            }
+            case '4':{
+                t.postorder(t.root);
+                break;
+            }
+            case '5':
+                return 0;
+        }
+    }
+}
