@@ -31,5 +31,7 @@ class BinaryTree{
 
             Node* parent = NULL;
             Node* current = NULL;
+
+            search(element, parent, current);
         }
 };
