@@ -14,3 +14,5 @@ class Node{
             rightchild = right;
         }
 };
+
+class BinaryTree{};
