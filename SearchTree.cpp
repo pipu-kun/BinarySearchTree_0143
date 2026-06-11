@@ -45,4 +45,8 @@ class BinaryTree{
                 parent->rightchild = newnode;
             }
         }
+
+        void search(string element, Node*& parent, Node *&current){
+            
+        }
 };
